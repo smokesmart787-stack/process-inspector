@@ -1,0 +1,9 @@
+Package: process-inspector
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.6)
+Maintainer: Your Name <your@email.com>
+Description: Simple process inspector tool
+ Shows list of running processes with PID and name

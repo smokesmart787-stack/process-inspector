@@ -1,0 +1,5 @@
+#!/bin/bash
+set -e
+echo "Process Inspector установлен успешно!"
+echo "Запустите командой: process-inspector"
+exit 0
